@@ -1,9 +1,17 @@
-## HF Manager
-Status: Ativo desde 01/2025<br><br><br>
+# HF Manager
+
+![Status](https://img.shields.io/badge/status-ativo%20desde%2001%2F2025-brightgreen)
 
 O **HF Manager** é um sistema de gerenciamento de servidores **DayZ**, com suporte para monitoramento de até **3 servidores simultâneos**.
 
-### ✨ Principais diferenciais
+[⬇️ Instalador](https://github.com/hfsoftwaree/HFManagerUpdate/releases/download/installer/hfmanager_installer.exe) ·
+[📖 Wiki](https://github.com/hfsoftwaree/HFManagerUpdate/wiki) ·
+[🎥 Vídeo de configuração](https://www.youtube.com/watch?v=sF_Hs_HkSzE&t=186s) ·
+[💬 Discord](https://discord.gg/Sfvm9TMRur)
+
+---
+
+## ✨ Principais diferenciais
 
 - **Gerenciamento centralizado:** monitoramento e administração de até 3 servidores DayZ simultaneamente.
 - **Automação de tarefas:** controle de inicialização, reinicialização, encerramento, backups e atualizações de mods e do DayZ.
@@ -16,21 +24,27 @@ O **HF Manager** é um sistema de gerenciamento de servidores **DayZ**, com supo
 - **Agendamento de configurações:** programação de alterações no arquivo `ServerDZ.cfg` para o próximo reinício, sem necessidade de interromper o servidor imediatamente.
 - **Segurança das credenciais:** criptografia das credenciais da Steam para reduzir sua exposição.
 - **Organização e gerenciamento de logs:** separação de arquivos por data, definição de políticas de retenção e remoção automática de logs antigos.
+
 ---
 
-## INTEGRAÇÕES
+## 🔌 Integrações
+
 - Steam
 - Discord
 - BEC
 - RCON
+
 ---
 
-## ADDONS COMPLEMENTARES
-- HFMFixMCK.pbo<br>
-https://github.com/hfsoftwaree/Dayz_Mod_HFMFixMCK
-  
-O que ele faz?<br>
-Gera o arquivo **HFM_Vehicles_FixMck_....log** na pasta "profile" (um novo a cada restart), registrando, para veículos com ID do MuchCarKey:
+## 🧩 Addons complementares
+
+### HFMFixMCK.pbo
+
+🔗 https://github.com/hfsoftwaree/Dayz_Mod_HFMFixMCK
+
+#### O que ele faz?
+
+Gera o arquivo `HFM_Vehicles_FixMck_....log` na pasta `profile` (um novo a cada restart), registrando, para veículos com ID do MuchCarKey:
 
 - Veículos e barcos existentes no mapa: nome, classname, ID MCK, posição e tempo de vida restante;
 - Entrada e saída de veículos, informando o assento ocupado;
@@ -39,159 +53,176 @@ Gera o arquivo **HFM_Vehicles_FixMck_....log** na pasta "profile" (um novo a cad
 - Veículo destruído, informando o jogador e a arma (quando identificáveis);
 - Veículo deletado (remoção da entidade), com a vida restante no banco de dados.
 
-Limitações:
+#### Limitações
 
 - Veículos sem ID MCK não são registrados.
 - Barcos são registrados apenas na inicialização.
-- Em destruição por colisão, explosão ou zumbis, o autor e a arma podem aparecer como UNKNOWN.
+- Em destruição por colisão, explosão ou zumbis, o autor e a arma podem aparecer como `UNKNOWN`.
 
-Por que ele é necessário?
-- Sem ele não é possiível utilizar a função: "Não mostrar veículos da lista" disponível em: Configurações > Webhook > Car in map (MCK)
-- Também não é possível enviar qualquer log ao discord referente a veículos
+#### Por que ele é necessário?
 
-Instalação
-- A adição ou remoção deste "pbo" ocorre de forma automática desde que utilizado o sistema para adicionar ou remover mod's do arquivo "BAT". Este "pbo" é somente lado servidor e será copiado para a pasta "Addons" do servidor.
+- Sem ele não é possível utilizar a função **"Não mostrar veículos da lista"**, disponível em: *Configurações > Webhook > Car in map (MCK)*.
+- Também não é possível enviar qualquer log ao Discord referente a veículos.
 
-Nota:
+#### Instalação
 
-- Este "pbo" possuí dependência do mod "MuchCarKey", portanto se remover o "MuchCarKey" do seu arquivo "BAT" de forma manual, remova também este ".pbo" da pasta "Addons" do seu servidor
+A adição ou remoção deste `.pbo` ocorre de forma automática, desde que seja utilizado o sistema para adicionar ou remover mods do arquivo `BAT`. Este `.pbo` é somente lado servidor e será copiado para a pasta `Addons` do servidor.
+
+> **⚠️ Nota:** este `.pbo` possui dependência do mod **MuchCarKey**. Portanto, se você remover o MuchCarKey do seu arquivo `BAT` de forma manual, remova também este `.pbo` da pasta `Addons` do seu servidor.
+
 ---
 
-TAREFAS EXECUTADAS
----
+## 📋 Tarefas executadas
 
-### MONITORAMENTO
-   - Monitora se o servidor está ativo e, caso tenha caído, o inicia novamente;
+### 🖥️ Monitoramento
 
-### BACKUP
-   - Desligamento automático em horário predefinido para realização de backup;
-   - Realiza backup em local definido pelo usuário;
-   - Realiza o backup de qualquer arquivo ou pasta selecionada;
-   - Sincronização do backup na nuvem;
-   - Inicialização do servidor após concluir o processo de backup;
-   - Remoção de backup antigo de forma automática, de acordo com o configurado.
+- Monitora se o servidor está ativo e, caso tenha caído, o inicia novamente.
 
-### RESTART
-   - Restart em horário predefinido;
-   - Envio de mensagem ao discord informando sobre a aproximação do restart com possíbilidade de informar o
-     tempo restante.
+### 💾 Backup
 
-### UPDATE DE MOD E DAYZ
-   - Envia mensagem ao discord informando sobre atualizações disponíveis e que o servidor será encerrado,
-     informando também na mensagem o tempo para desligamento de acordo com o configurado;
-   - Envia mensagem ao discord informando quais MODS ou versão do DAYZ houve atualização;
-   - Envia mensagem ao discord informando que o processo de atualização terminou e que o servidor será iniciado;
-   - Mods que não estão em uso no servidor, serão atualizados de forma silenciosa;
-   - Nas atualizações do Dayz, os arquivos da pasta 'mpmission' não são atualizados automaticamente. No entanto,
-     quando o Webhook estiver devidamente configurado, o administrador será notificado sobre quais arquivos 
-     sofreram alterações. Essa funcionalidade evita sobscrever arquivos modificados em uso no servidor.
+- Desligamento automático em horário predefinido para realização de backup;
+- Realiza backup em local definido pelo usuário;
+- Realiza o backup de qualquer arquivo ou pasta selecionada;
+- Sincronização do backup na nuvem;
+- Inicialização do servidor após concluir o processo de backup;
+- Remoção de backup antigo de forma automática, de acordo com o configurado.
 
-### VERIFICAÇÃO DE INTEGRIDADE DE ARQUIVOS DO DAYZ
-   - Verificação parcial dos arquivos do DayZ, utilizando uma lista de arquivos e pastas autorizados, preservando 
-     configurações personalizadas do servidor;
-   - Verificação total dos arquivos do DayZ, comparando os arquivos da instalação de origem com os arquivos do 
-     servidor;
-   - Identificação de arquivos ausentes ou modificados, com restauração automática a partir dos arquivos da origem;
-   - Opção de seleção entre verificação parcial e total, permitindo adequar o procedimento ao tipo de servidor;
-   - Verificação do estado do servidor antes de iniciar o procedimento, impedindo a execução enquanto o servidor estiver 
-     ativo.
+### 🔁 Restart
 
-   NOTA:
-     A verificação parcial é indicada para servidores PvE com configurações personalizadas, pois não será alterado, 
-     modificado ou substituido nenhum arquivo da pasta MPMISSIONS e PROFILE . 
-     A verificação total é indicada para servidores vanilla e pode substituir arquivos de configuração modificados da pasta
-     MPMISSIONS e PROFILE.
+- Restart em horário predefinido;
+- Envio de mensagem ao Discord informando sobre a aproximação do restart, com possibilidade de informar o tempo restante.
 
-### STEAM
-   - Integração com a Steam para: Baixar, atualizar e monitorar atualizações de mod de forma automática;
-   - Login e senha da steam são criptografados, evitando sua exposição e mantendo a segurança dos dados.
+### 🔄 Update de mod e DayZ
 
-### GERENCIADOR DE MOD INSTALADO
-   - Exibe em uma única tela os seguintes dados
-        - Todos os mod baixados da steam;
-        - Todos os mod na pasta do servidor;
-        - Todos os mod em uso no BAT.
-        - Possíbilidade de remover mod da pasta da steam, da raiz do servidor e também em uso com um único 
-          clique, evitando acumulo de mod baixado sem estarem em uso;
-        - Possíbilidade de veríficar quais MODS não estão em uso no servidor, através de comparativo entre:
-          pasta da steam | raiz do servidor | listados no bat  
-        - Possíbilidade de Editar/Vizualizar o arquivo bat sem precisar navegar até a pasta do servidor
+- Envia mensagem ao Discord informando sobre atualizações disponíveis e que o servidor será encerrado, informando também na mensagem o tempo para desligamento, de acordo com o configurado;
+- Envia mensagem ao Discord informando quais mods ou versão do DayZ tiveram atualização;
+- Envia mensagem ao Discord informando que o processo de atualização terminou e que o servidor será iniciado;
+- Mods que não estão em uso no servidor serão atualizados de forma silenciosa;
+- Nas atualizações do DayZ, os arquivos da pasta `mpmissions` não são atualizados automaticamente. No entanto, quando o Webhook estiver devidamente configurado, o administrador será notificado sobre quais arquivos sofreram alterações. Essa funcionalidade evita sobrescrever arquivos modificados em uso no servidor.
 
-### BEC
-   - Opção para inicialização e monitoramento de forma automática;
+### ⏱️ Parâmetro update
 
-### SERVERDZ.CFG
-   - Possíbilidade de agendamento de alteração deste arquivo para o próximo restart do servidor, com isso não é
-     necessário parar o servidor ou ficar aguardando restart para realizar tais alterações.
+Opção para definir o tempo de intervalo para:
 
-### PARAMETRO UPDATE
-   - Opção para definir o tempo de intervalo para:
-     - Monitoramento de atualizações de MOD e DAYZ;
-     - Tempo para encerrar o servidor após detectar atualizações.	 
+- Monitoramento de atualizações de mod e DayZ;
+- Tempo para encerrar o servidor após detectar atualizações.
 
-### VEÍCULOS
-   - Integração com MOD: MCK
-     - Ao iniciar o servidor, será enviado ao discord, log dos veículos encontrados no mapa e sua respectiva 
-       localização. Há possíbilidade de informar quais veículos não devem ser informado a localização;
-     - Quando um veículo for destruído, será enviado ao discord, log informando o veículo e sua localização;
-     - Quando um veículo for para garavem virtual, será enviado ao discord, log informando o veículo e sua
-       localização.
+### 🛡️ Verificação de integridade de arquivos do DayZ
 
-### KOTH
-   - Integração com MZ KOTH
-      - Monitora spaw do KOTH e envia a hora de inicio do evento para o discord;
-      - Com este procedimento, resolve-se o problema do player não saber se dará tempo de ir ao KOTH;
+- Verificação parcial dos arquivos do DayZ, utilizando uma lista de arquivos e pastas autorizados, preservando configurações personalizadas do servidor;
+- Verificação total dos arquivos do DayZ, comparando os arquivos da instalação de origem com os arquivos do servidor;
+- Identificação de arquivos ausentes ou modificados, com restauração automática a partir dos arquivos da origem;
+- Opção de seleção entre verificação parcial e total, permitindo adequar o procedimento ao tipo de servidor;
+- Verificação do estado do servidor antes de iniciar o procedimento, impedindo a execução enquanto o servidor estiver ativo.
 
-### LOGS DIVERSOS
-   - Move arquivos de log da pasta "Profile" para a pasta "log" na raiz do servidor, organizando-os por data
-     sempre que o servidor reiniciar;
-   - Opção apra definir quais logs serão movidos da pasta profile para logs;
-   - Opção para definir a Política de logs, permitindo definir quais logs serão mantidos e por quanto tempo.
+> **📌 Nota:**
+> - A **verificação parcial** é indicada para servidores **PvE** com configurações personalizadas, pois não será alterado, modificado ou substituído nenhum arquivo das pastas `mpmissions` e `profile`.
+> - A **verificação total** é indicada para servidores **vanilla** e pode substituir arquivos de configuração modificados das pastas `mpmissions` e `profile`.
 
-### LOGS ADM
-   - Possibilidade de envio do arquivo "crash" para o discord;
-   - Possibilidade de envio do arquivo "serverconsole" para o discord;
-        
-### IP
-   - Monitora mudanças no IP e, caso ocorram, envia uma mensagem para o Discord informando sobre a alteração.
+### 🎮 Steam
 
-### LOGS GERADOS PELO SISTEMA
-   - Remoção de log antigo de forma automática;
+- Integração com a Steam para baixar, atualizar e monitorar atualizações de mod de forma automática;
+- Login e senha da Steam são criptografados, evitando sua exposição e mantendo a segurança dos dados.
 
-### SHUTDOWN
-   - Criação do arquivo "shutdown.bat" de forma automática;
+### 🧰 Gerenciador de mod instalado
 
-### RCON
-Encerramento e Restart realizados, por padrão, via comando RCON, executando os seguintes procedimentos:
-   - Bloqueia o servidor para novas conexões;
-   - Envia uma mensagem in-game informando sobre o encerramento/restart;
-   - Expulsa todos os jogadores antes do encerramento;
-   - Salva todo o progresso do jogo;
-   - Encerra o servidor.
+Exibe em uma única tela os seguintes dados:
 
-NOTA:<br>
-Caso algo falhe, o sistema continuará realizando o encerramento/restart via BAT, caso esteja configurado dessa forma
+- Todos os mods baixados da Steam;
+- Todos os mods na pasta do servidor;
+- Todos os mods em uso no BAT.
 
-### DISCORD
+Recursos:
+
+- Possibilidade de remover mod da pasta da Steam, da raiz do servidor e também em uso, com um único clique, evitando acúmulo de mods baixados sem estarem em uso;
+- Possibilidade de verificar quais mods não estão em uso no servidor, através de comparativo entre: pasta da Steam | raiz do servidor | listados no BAT;
+- Possibilidade de editar/visualizar o arquivo BAT sem precisar navegar até a pasta do servidor.
+
+### 🤖 BEC
+
+- Opção para inicialização e monitoramento de forma automática.
+
+### ⚙️ ServerDZ.cfg
+
+- Possibilidade de agendamento de alteração deste arquivo para o próximo restart do servidor. Com isso, não é necessário parar o servidor ou ficar aguardando restart para realizar tais alterações.
+
+### 🚗 Veículos
+
+Integração com o mod **MCK**:
+
+- Ao iniciar o servidor, será enviado ao Discord o log dos veículos encontrados no mapa e sua respectiva localização. Há possibilidade de informar quais veículos não devem ter a localização informada;
+- Quando um veículo for destruído, será enviado ao Discord log informando o veículo e sua localização;
+- Quando um veículo for para a garagem virtual, será enviado ao Discord log informando o veículo e sua localização.
+
+### 👑 KOTH
+
+Integração com **MZ KOTH**:
+
+- Monitora o spawn do KOTH e envia a hora de início do evento para o Discord;
+- Com este procedimento, resolve-se o problema do player não saber se dará tempo de ir ao KOTH.
+
+### 📁 Logs diversos
+
+- Move arquivos de log da pasta `profile` para a pasta `log` na raiz do servidor, organizando-os por data sempre que o servidor reiniciar;
+- Opção para definir quais logs serão movidos da pasta `profile` para `log`;
+- Opção para definir a política de logs, permitindo definir quais logs serão mantidos e por quanto tempo.
+
+### 🧾 Logs ADM
+
+- Possibilidade de envio do arquivo `crash` para o Discord;
+- Possibilidade de envio do arquivo `serverconsole` para o Discord.
+
+### 🌐 IP
+
+- Monitora mudanças no IP e, caso ocorram, envia uma mensagem para o Discord informando sobre a alteração.
+
+### 🗑️ Logs gerados pelo sistema
+
+- Remoção de log antigo de forma automática.
+
+### ⏻ Shutdown
+
+- Criação do arquivo `shutdown.bat` de forma automática.
+
+### 🔒 RCON
+
+Encerramento e restart realizados, por padrão, via comando RCON, executando os seguintes procedimentos:
+
+1. Bloqueia o servidor para novas conexões;
+2. Envia uma mensagem in-game informando sobre o encerramento/restart;
+3. Expulsa todos os jogadores antes do encerramento;
+4. Salva todo o progresso do jogo;
+5. Encerra o servidor.
+
+> **📌 Nota:** caso algo falhe, o sistema continuará realizando o encerramento/restart via BAT, caso esteja configurado dessa forma.
+
+### 💬 Discord
+
 Integração com envio de dados para as seguintes tarefas:
-   - Update de MOD e DAYZ;
-   - Car in Map;
-   - Car Destroyed;
-   - Car Virtualized;
-   - KOTH;
-   - Crash.log;
-   - Serverconsole.log;
-   - Restart
-     
----
-<br>
 
-- Discord: https://discord.gg/Sfvm9TMRur
-- Instalador: [https://github.com/hfsoftwaree/HFManagerUpdate/releases/download/installer/hfmanager.exe](https://github.com/hfsoftwaree/HFManagerUpdate/releases/download/installer/hfmanager_installer.exe) 
-- Configuração:<br>
-  - **Youtube:** - https://www.youtube.com/watch?v=sF_Hs_HkSzE&t=186s (Video desatualizado, mas ainda válido)
-  - **Wiki:** - https://github.com/hfsoftwaree/HFManagerUpdate/wiki (Atualizado)
-<br><br>
+- Update de mod e DayZ;
+- Car in Map;
+- Car Destroyed;
+- Car Virtualized;
+- KOTH;
+- Crash.log;
+- Serverconsole.log;
+- Restart.
+
+---
+
+## 📚 Links úteis
+
+| Recurso | Link |
+|---|---|
+| 💬 Discord | https://discord.gg/Sfvm9TMRur |
+| ⬇️ Instalador | [Baixar instalador](https://github.com/hfsoftwaree/HFManagerUpdate/releases/download/installer/hfmanager_installer.exe) |
+| 📖 Wiki (atualizada) | https://github.com/hfsoftwaree/HFManagerUpdate/wiki |
+| 🎥 YouTube (vídeo desatualizado, mas ainda válido) | https://www.youtube.com/watch?v=sF_Hs_HkSzE&t=186s |
+
+---
+
+## 🖼️ Capturas de tela
 Tela de monitoramento do sistema:<br>
 ![Tela do Sistema](Tela.png)<br><br>
 Tela de configuração de diretórios:<br>
