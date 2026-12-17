@@ -1,6 +1,6 @@
 # HF Manager
 
-![Status](https://img.shields.io/badge/status-ativo%20desde%2001%2F2025-brightgreen)
+![Status](https://img.shields.io/badge/status-ativo%20desde%202024-brightgreen)
 
 O **HF Manager** é um sistema de gerenciamento de servidores **DayZ**, com suporte para monitoramento de até **3 servidores simultâneos**.
 
