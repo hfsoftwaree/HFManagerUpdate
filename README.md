@@ -1,6 +1,7 @@
 # HF Manager
 
 ![Status](https://img.shields.io/badge/status-ativo%20desde%202024-brightgreen)
+![Licença](https://img.shields.io/badge/licen%C3%A7a-freeware-blue)
 
 O **HF Manager** é um sistema de gerenciamento de servidores **DayZ**, com suporte para monitoramento de até **3 servidores simultâneos**.
 
@@ -214,6 +215,14 @@ Integração com envio de dados para as seguintes tarefas:
 | ⬇️ Instalador | [Baixar instalador](https://github.com/hfsoftwaree/HFManagerUpdate/releases/download/installer/hfmanager_installer.exe) |
 | 📖 Wiki (atualizada) | https://github.com/hfsoftwaree/HFManagerUpdate/wiki |
 | 🎥 YouTube (vídeo desatualizado, mas ainda válido) | https://www.youtube.com/watch?v=sF_Hs_HkSzE&t=186s |
+
+---
+
+## 📄 Licença
+
+O HF Manager é **gratuito** para baixar, instalar e utilizar.
+O **código-fonte é proprietário** e não está disponível.
+Consulte o arquivo [LICENSE](LICENSE) para os termos completos.
 
 ---
 
