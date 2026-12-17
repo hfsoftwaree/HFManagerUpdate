@@ -1,13 +1,9 @@
 # HF Manager
 
-![Status](https://img.shields.io/badge/status-ativo%20desde%2001%2F2025-brightgreen)
+![Status](https://img.shields.io/badge/status-ativo%20desde%202024-brightgreen)
+![Licença](https://img.shields.io/badge/licen%C3%A7a-freeware-blue)
 
 O **HF Manager** é um sistema de gerenciamento de servidores **DayZ**, com suporte para monitoramento de até **3 servidores simultâneos**.
-
-[⬇️ Instalador](https://github.com/hfsoftwaree/HFManagerUpdate/releases/download/installer/hfmanager_installer.exe) ·
-[📖 Wiki](https://github.com/hfsoftwaree/HFManagerUpdate/wiki) ·
-[🎥 Vídeo de configuração](https://www.youtube.com/watch?v=sF_Hs_HkSzE&t=186s) ·
-[💬 Discord](https://discord.gg/Sfvm9TMRur)
 
 ---
 
@@ -252,50 +248,58 @@ Integração com envio de dados para as seguintes tarefas:
 
 ---
 
+## 📄 Licença
+
+O HF Manager é **gratuito** para baixar, instalar e utilizar.
+O **código-fonte é proprietário** e não está disponível.
+Consulte o arquivo [LICENSE](LICENSE) para os termos completos.
+
+---
+
 ## 🖼️ Capturas de tela
 Tela de monitoramento do sistema:<br>
-![Tela do Sistema](Tela.png)<br><br>
+![Tela do Sistema](Docs/Tela.png)<br><br>
 Tela de configuração de diretórios:<br>
-![Tela do Sistema](Diretorio.png)<br><br>
+![Tela do Sistema](Docs/Diretorio.png)<br><br>
 Tela de configuração para atualização de MOD:<br>
-![Tela do Sistema](ConfigUpdateMod.png)<br><br>
+![Tela do Sistema](Docs/ConfigUpdateMod.png)<br><br>
 Tela de configuração para atualização do DAYZ:<br>
-![Tela do Sistema](ConfigUpdateDayz.png)<br><br>
+![Tela do Sistema](Docs/ConfigUpdateDayz.png)<br><br>
 Tela de configuração do webhook Update Mod e Dayz:<br>
-![Tela do Sistema](DiscordUpdateModDayz.png)<br><br>
+![Tela do Sistema](Docs/DiscordUpdateModDayz.png)<br><br>
 Tela de configuração do webhook para Car Finder:<br>
-![Tela do Sistema](DiscordCarFinder.png)<br><br>
+![Tela do Sistema](Docs/DiscordCarFinder.png)<br><br>
 Tela de configuração do webhook para Car Destroyed:<br>
-![Tela do Sistema](CarDestroyed.png)<br><br>
+![Tela do Sistema](Docs/CarDestroyed.png)<br><br>
 Tela de configuração do webhook para Car Deleted:<br>
-![Tela do Sistema](CarDeleted.png)<br><br>
+![Tela do Sistema](Docs/CarDeleted.png)<br><br>
 Tela de configuração do webhook para KOTH:<br>
-![Tela do Sistema](DiscordKOTH.png)<br><br>
+![Tela do Sistema](Docs/DiscordKOTH.png)<br><br>
 Tela de configuração do webhook para Crash.log:<br>
-![Tela do Sistema](DiscordCrashLog.png)<br><br>
+![Tela do Sistema](Docs/DiscordCrashLog.png)<br><br>
 Tela de configuração do webhook para Serverconsole.log:<br>
-![Tela do Sistema](DiscordServerconsoleLog.png)<br><br>
+![Tela do Sistema](Docs/DiscordServerconsoleLog.png)<br><br>
 Tela de configuração do webhook para Restart.log:<br>
-![Tela do Sistema](WebhookRestart.png)<br><br>
+![Tela do Sistema](Docs/WebhookRestart.png)<br><br>
 Tela de configuração do Backup:<br>
-![Tela do Sistema](Backup.png)<br><br>
+![Tela do Sistema](Docs/Backup.png)<br><br>
 Tela de configuração do Restart:<br>
-![Tela do Sistema](Restart.png)<br><br>
+![Tela do Sistema](Docs/Restart.png)<br><br>
 Tela de configuração da integração com BEC:<br>
-![Tela do Sistema](BEC.png)<br><br>
+![Tela do Sistema](Docs/BEC.png)<br><br>
 Tela de configuração da integração com Steam - Credenciais:<br>
-![Tela do Sistema](SteamCredenciais.png)<br><br>
+![Tela do Sistema](Docs/SteamCredenciais.png)<br><br>
 Tela de configuração da integração com Steam - Baixar MOD:<br>
-![Tela do Sistema](SteamBaixarMod.png)<br><br>
+![Tela do Sistema](Docs/SteamBaixarMod.png)<br><br>
 Tela de configuração da integração com Steam - Gerenciar MOD:<br>
-![Tela do Sistema](SteamGerenciarMod.png)<br><br>
+![Tela do Sistema](Docs/SteamGerenciarMod.png)<br><br>
 Tela de configuração do arquivo ServerDZ.cfg:<br>
-![Tela do Sistema](editcfg.png)<br><br>
+![Tela do Sistema](Docs/editcfg.png)<br><br>
 Tela de configuração de parametros:<br>
-![Tela do Sistema](painelcontrol.png)<br><br>
+![Tela do Sistema](Docs/painelcontrol.png)<br><br>
 Tela de configuração de Politica de Logs:<br>
-![Tela do Sistema](PoliticaLogs.png)<br><br>
+![Tela do Sistema](Docs/PoliticaLogs.png)<br><br>
 Tela de configuração de RCON:<br>
-![Tela do Sistema](Rcon.png)<br><br>
+![Tela do Sistema](Docs/Rcon.png)<br><br>
 
 
