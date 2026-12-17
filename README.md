@@ -6,15 +6,6 @@ O **HF Manager** é um sistema de gerenciamento de servidores **DayZ**, com supo
 
 ---
 
-## 🔗 Links
-
-- [⬇️ Instalador](https://github.com/hfsoftwaree/HFManagerUpdate/releases/download/installer/hfmanager_installer.exe) 
-- [📖 Wiki](https://github.com/hfsoftwaree/HFManagerUpdate/wiki) 
-- [🎥 Vídeo de configuração](https://www.youtube.com/watch?v=sF_Hs_HkSzE&t=186s) 
-- [💬 Discord](https://discord.gg/Sfvm9TMRur)
-
----
-
 ## ✨ Principais diferenciais
 
 - **Gerenciamento centralizado:** monitoramento e administração de até 3 servidores DayZ simultaneamente.
