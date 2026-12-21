@@ -32,6 +32,36 @@ O **HF Manager** é um sistema de gerenciamento de servidores **DayZ**, com supo
 
 ---
 
+## 🗂️ Arquivos de configuração e logs
+
+O HF Manager armazena suas configurações em arquivos locais, dentro da pasta `Config`, no diretório do sistema.
+
+```
+📁 HFManager
+├── 📁 Config   → configurações do sistema (.json, .ini, .txt)
+└── 📁 Log      → logs gerados pelo sistema
+```
+
+### 📁 Config
+
+| Formato | Função |
+|---|---|
+| `.json` | Configurações estruturadas: servidores, tarefas, Discord, backup, política de logs etc. |
+| `.ini` | Parâmetros gerais do sistema |
+| `.txt` | Listas e dados auxiliares |
+
+### 📁 Log
+
+Os logs gerados pelo próprio HF Manager ficam na pasta `Log`, dentro do diretório do sistema. A remoção de logs antigos ocorre de forma automática, conforme a política configurada.
+
+📌 **Notas:**
+- As credenciais da Steam são armazenadas de forma **criptografada**, nunca em texto puro.
+- Para migrar o sistema para outra máquina ou restaurar após formatação, basta copiar a pasta `Config` para o diretório do HF Manager.
+- Recomenda-se fazer uma cópia da pasta `Config` antes de qualquer edição manual.
+- Recomenda-se não editar os arquivos manualmente, mas se o fizer, o faça com o HF Manager fechado, para evitar que o sistema sobrescreva as alterações.
+- Ao pedir suporte, **não compartilhe publicamente** arquivos da pasta `Config`, pois podem conter URLs de webhook do Discord e outros dados sensíveis.
+- A pasta `Log` do HF Manager guarda apenas os logs do próprio sistema. Os logs do servidor DayZ organizados por data ficam na pasta `log` na raiz do servidor.
+
 ## 🧩 Addons complementares
 
 ### HFMFixMCK.pbo
@@ -213,7 +243,7 @@ Integração com envio de dados para as seguintes tarefas:
 |---|---|
 | 💬 Discord | https://discord.gg/Sfvm9TMRur |
 | ⬇️ Instalador | [Baixar instalador](https://github.com/hfsoftwaree/HFManagerUpdate/releases/download/installer/hfmanager_installer.exe) |
-| 📖 Wiki | https://github.com/hfsoftwaree/HFManagerUpdate/wiki |
+| 📖 Wiki (atualizada) | https://github.com/hfsoftwaree/HFManagerUpdate/wiki |
 
 ---
 
