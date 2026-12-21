@@ -244,7 +244,7 @@ Integração com envio de dados para as seguintes tarefas:
 | 💬 Discord | https://discord.gg/Sfvm9TMRur |
 | ⬇️ Instalador | [Baixar instalador](https://github.com/hfsoftwaree/HFManagerUpdate/releases/download/installer/hfmanager_installer.exe) |
 | 📖 Wiki (atualizada) | https://github.com/hfsoftwaree/HFManagerUpdate/wiki |
-| 🎥 YouTube (vídeo desatualizado, mas ainda válido) | https://www.youtube.com/watch?v=sF_Hs_HkSzE&t=186s |
+
 
 ---
 
