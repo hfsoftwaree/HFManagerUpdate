@@ -1,5 +1,16 @@
 # Histórico de Atualizações
 
+## v1.52.8.1603 – 23/12/2026
+
+- Adicionado o submenu **Suporte | Discord** ao menu **Sobre**.
+- Adicionado o submenu **Documentação** ao menu **Sobre**, com acesso à Wiki do GitHub.
+- Adicionado ao formulário de configuração do **RCON**, botão para importar os dados individualmente.
+- Reorganizado o menu **WebHook**, com a inclusão de novos separadores para melhorar a organização das configurações.
+- Ajustada a validação do arquivo **ServerDZ.cfg**: antes de abrir o arquivo, o sistema verifica se existe uma configuração definida para o servidor selecionado, impedindo a abertura de arquivos sem configuração.
+- **WebHook – Car in Map, Car Destroyed e Car Deleted:** adicionada a validação do arquivo BAT e da presença do mod **MuchCarKey** no servidor selecionado. Quando o mod não estiver instalado, os componentes relacionados são desativados, evitando configurações desnecessárias e possíveis erros.
+- **WebHook – KOTH:** adicionada a validação do arquivo BAT e da presença do mod **MZ KOTH** no servidor selecionado. Quando o mod não estiver instalado, os componentes relacionados são desativados.
+- Ajustado o menu **Últimas Atualizações**, que agora direciona diretamente para a página `update.md` do GitHub.
+
 ## v1.51.7.1575 – 12/12/2026
 
 - Correção da mensagem enviada ao Discord referente ao KOTH.
