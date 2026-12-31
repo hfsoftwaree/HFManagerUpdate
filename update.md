@@ -1,5 +1,21 @@
 # Histórico de Atualizações
 
+## v1.53.9.1624 – 31/12/2026
+
+- **Configurar Diretório do Servidor:** após informar o caminho do arquivo `.bat`, as janelas de seleção de arquivo ou diretório dos demais campos passam a abrir, por padrão, no mesmo diretório.
+- **Baixar Mod:**
+  - Ajustado o botão **Importar lista de últimos mods baixados**.
+  - Criado o botão **Importar lista de últimos mods selecionados**.
+  - Alterado o nome do botão **Remover selecionado** para **Remover todos da seleção**.
+  - Alterado o nome do arquivo `listamod.txt` para `listamodbaixado.txt`.
+- **Atualização do DayZ:**
+  - Corrigida a detecção de arquivos que existem na origem, mas estão ausentes no servidor. Agora eles são identificados e copiados.
+  - Pastas e subpastas ausentes em `dta`, `addons`, `sakhal\addons` e `nasdara\addons` agora são criadas e sincronizadas.
+  - A verificação passou a analisar também o conteúdo dessas pastas, e não apenas os arquivos da raiz do servidor.
+  - As mensagens de status agora diferenciam uma nova versão do DayZ de uma sincronização de arquivos ausentes ou desatualizados.
+
+---
+
 ## v1.52.8.1603 – 23/12/2026
 
 - Adicionado o submenu **Suporte | Discord** ao menu **Sobre**.
